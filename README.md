@@ -4,8 +4,7 @@ A premium, fully responsive **static prototype website** for *Liverpool Hair Los
 
 ## 🔗 Live Preview
 
-> _Deploy to GitHub Pages to populate this link:_
-> **`https://<your-github-username>.github.io/liverpool-hair-loss-clinic/`**
+**▶ https://klyrbuild-hue.github.io/liverpool-hair-loss-clinic/**
 
 To preview locally, just open `index.html` in your browser — no build step required.
 
